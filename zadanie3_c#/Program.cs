@@ -21,4 +21,29 @@ namespace zadanie3
             return words; 
         }
     }
+
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.WriteLine("Введите предложение: ");
+            string sentence = Console.ReadLine();
+
+            string[] words = sentence.Split(' ');
+
+            words = Logic.SortWords(words);
+
+            Console.WriteLine("Результат: ");
+
+            for (int i = 0; i < words.Length; i++)
+            {
+                Console.WriteLine(words[i] + " ");
+            }
+
+            /*foreach (string word in words)
+             * {
+             *      Console.WriteLine(word + " ");
+             * }*/
+        }
+    }
 }
