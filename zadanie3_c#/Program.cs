@@ -37,12 +37,12 @@ namespace zadanie3
 
             for (int i = 0; i < words.Length; i++)
             {
-                Console.WriteLine(words[i] + " ");
+                Console.Write(words[i] + " ");
             }
 
             /*foreach (string word in words)
              * {
-             *      Console.WriteLine(word + " ");
+             *      Console.Write(word + " ");
              * }*/
         }
     }
