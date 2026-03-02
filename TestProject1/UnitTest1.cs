@@ -38,7 +38,7 @@ namespace TestProject1
             string[] exp = { "привет" };
 
             string[] res = Logic.SortWords(sentence);
-            Assert.AreEqual(exp, res);
+            Assert.AreEqual(exp, res); 
         }
     }
 }
