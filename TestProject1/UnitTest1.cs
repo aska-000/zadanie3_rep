@@ -14,31 +14,40 @@ namespace TestProject1
         [Test]
         public void Test1()
         {
-            string[] sentence = { "Привет", "мир", "программирования" };
-            string[] exp = { "программирования", "Привет", "мир" };
+            string sentence = "Милый кот мурчит";
 
-            string[] res = Logic.SortWords(sentence);
+            string[] words = sentence.Split(' ');
+            string[] res = Logic.SortWords(words);
+
+            string[] exp = { "мурчит", "Милый", "кот" };
+
             Assert.AreEqual(exp, res);
         }
 
         [Test]
         public void Test2()
         {
-            string[] sentence = { "кот", "дом", "лес" };
-            string[] exp = { "кот", "дом", "лес" };
+            string sentence = "дело поле роща";
 
-            string[] res = Logic.SortWords(sentence);
+            string[] words = sentence.Split(' ');
+            string[] res = Logic.SortWords(words);
+
+            string[] exp = { "дело", "поле", "роща" };
+
             Assert.AreEqual(exp, res);
         }
 
         [Test]
         public void Test3()
         {
-            string[] sentence = { "привет" };
-            string[] exp = { "привет" };
+            string sentence = "Алёна";
 
-            string[] res = Logic.SortWords(sentence);
-            Assert.AreEqual(exp, res); 
+            string[] words = sentence.Split(' ');
+            string[] res = Logic.SortWords(words);
+
+            string[] exp = { "Алёна" };
+
+            Assert.AreEqual(exp, res);
         }
     }
 }
