@@ -4,8 +4,10 @@ namespace zadanie3
 {
     public class Logic
     {
-        public static string[] SortWords(string[] words)
+        public static string[] SortWords(string sentence)
         {
+            string[] words = sentence.Split(' ');
+
             for (int i = 0; i < words.Length; i++)
             {
                 for (int j = i + 1; j < words.Length; j++)
@@ -29,9 +31,7 @@ namespace zadanie3
             Console.WriteLine("Введите предложение: ");
             string sentence = Console.ReadLine();
 
-            string[] words = sentence.Split(' ');
-
-            words = Logic.SortWords(words);
+            string[] words = Logic.SortWords(sentence);
 
             Console.WriteLine("Результат: ");
 

@@ -16,12 +16,11 @@ namespace TestProject1
         {
             string sentence = "Милый кот мурчит";
 
-            string[] words = sentence.Split(' ');
-            string[] res = Logic.SortWords(words);
+            string[] res = Logic.SortWords(sentence);
 
-            string[] exp = { "мурчит", "Милый", "кот" };
+            string[] due = { "мурчит", "Милый", "кот" };
 
-            Assert.AreEqual(exp, res);
+            Assert.AreEqual(due, res);
         }
 
         [Test]
@@ -29,12 +28,11 @@ namespace TestProject1
         {
             string sentence = "дело поле роща";
 
-            string[] words = sentence.Split(' ');
-            string[] res = Logic.SortWords(words);
+            string[] res = Logic.SortWords(sentence);
 
-            string[] exp = { "дело", "поле", "роща" };
+            string[] due = { "дело", "поле", "роща" };
 
-            Assert.AreEqual(exp, res);
+            Assert.AreEqual(due, res);
         }
 
         [Test]
@@ -42,12 +40,11 @@ namespace TestProject1
         {
             string sentence = "Алёна";
 
-            string[] words = sentence.Split(' ');
-            string[] res = Logic.SortWords(words);
+            string[] res = Logic.SortWords(sentence);
 
-            string[] exp = { "Алёна" };
+            string[] due = { "Алёна" };
 
-            Assert.AreEqual(exp, res);
+            Assert.AreEqual(due, res);
         }
     }
 }
